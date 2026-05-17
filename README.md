@@ -87,6 +87,5 @@ Durante o desenvolvimento do projeto foram utilizados conceitos como:
 
 Gabriel Silva de Almeida
 
-- GitHub: https://github.com/bielsiilva
 - LinkedIn: https://linkedin.com/in/gabriel-silva-de-almeida-a7a263196/
 
